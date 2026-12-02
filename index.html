@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@beezz | Digital Art Portfolio & Safe Commissions</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        plum: {
+                            950: '#0f0716',
+                            900: '#190c26',
+                            800: '#27133b',
+                        },
+                        neon: {
+                            pink: '#ff4ecd',
+                            purple: '#9d4edd',
+                            lavender: '#e0aaff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-plum-950 text-purple-50 font-sans antialiased selection:bg-pink-500 selection:text-white overflow-x-hidden">
+
+    <!-- Ambient Background Glows -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-purple-600/25 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-32 w-[30rem] h-[30rem] bg-pink-600/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-fuchsia-700/20 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- Sticky Glass Navigation -->
+    <header class="sticky top-0 z-40 backdrop-blur-xl bg-plum-950/75 border-b border-pink-500/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Handle -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-purple-600 to-pink-500 flex items-center justify-center text-white font-display font-extrabold shadow-lg shadow-pink-500/30 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-wand-magic-sparkles text-sm"></i>
+                </span>
+                <span class="font-display font-extrabold text-xl tracking-tight bg-gradient-to-r from-pink-300 via-purple-200 to-pink-400 bg-clip-text text-transparent">
+                    @beezz
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-purple-200/90">
+                <a href="#gallery" class="hover:text-pink-400 transition-colors">Art Gallery</a>
+                <a href="#bundles" class="hover:text-pink-400 transition-colors">Commission Bundles</a>
+                <a href="#safety" class="hover:text-pink-400 transition-colors flex items-center gap-1.5">
+                    <i class="fa-solid fa-shield-halved text-pink-400"></i> Safe Payments & ToS
+                </a>
+                <a href="#order" class="px-4 py-2 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-white font-semibold shadow-md shadow-pink-500/25 hover:opacity-95 transition">
+                    Request Slot
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-purple-900/50 border border-pink-500/20 text-pink-300 hover:bg-purple-800/60">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Nav -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-5 space-y-2 bg-plum-900/95 border-b border-pink-500/20">
+            <a href="#gallery" class="block px-4 py-2.5 rounded-xl hover:bg-purple-800/50 text-purple-100 font-medium">Art Gallery</a>
+            <a href="#bundles" class="block px-4 py-2.5 rounded-xl hover:bg-purple-800/50 text-purple-100 font-medium">Commission Bundles</a>
+            <a href="#safety" class="block px-4 py-2.5 rounded-xl hover:bg-purple-800/50 text-pink-300 font-medium">Safe Payments & ToS</a>
+            <a href="#order" class="block px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-pink-500 text-white text-center font-semibold mt-2">Request Slot</a>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <!-- 1. HERO SECTION -->
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 md:pt-24 md:pb-28 text-center">
+            <!-- Status Pill -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-900/60 border border-pink-400/30 text-pink-200 text-xs sm:text-sm font-medium mb-6 shadow-inner">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Commissions OPEN • 3 Slots Available</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-tight mb-6">
+                Dreamy Character Art &amp; <br class="hidden sm:inline">
+                <span class="bg-gradient-to-r from-pink-400 via-fuchsia-300 to-purple-400 bg-clip-text text-transparent">
+                    Illustrations by @beezz
+                </span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-purple-200/85 leading-relaxed mb-10">
+                Expressive sketches, vibrant full-color character illustrations, and custom reference bundles. Protected by verified invoice-only checkout so every commission is 100% transparent and scam-proof.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#gallery" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-pink-500 text-white font-bold text-base shadow-xl shadow-pink-600/30 hover:scale-[1.02] active:scale-[0.99] transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-palette"></i> View Art Gallery
+                </a>
+                <a href="#bundles" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-purple-900/50 hover:bg-purple-800/70 border border-pink-400/30 text-pink-100 font-bold text-base backdrop-blur-md transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-sparkles text-pink-400"></i> Commission Me
+                </a>
+            </div>
+
+            <!-- Trust Badges Strip -->
+            <div class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto text-left">
+                <div class="p-4 rounded-2xl bg-purple-900/30 border border-purple-500/20 backdrop-blur-sm">
+                    <div class="text-pink-400 font-bold text-sm mb-1"><i class="fa-solid fa-file-invoice-dollar mr-1.5"></i>Official Invoices</div>
+                    <p class="text-xs text-purple-200/75">PayPal G&amp;S, VGen, or Stripe buyer protection.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-purple-900/30 border border-purple-500/20 backdrop-blur-sm">
+                    <div class="text-pink-400 font-bold text-sm mb-1"><i class="fa-solid fa-eye mr-1.5"></i>WIP Checkpoints</div>
+                    <p class="text-xs text-purple-200/75">Approve sketch &amp; base colors before final render.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-purple-900/30 border border-purple-500/20 backdrop-blur-sm">
+                    <div class="text-pink-400 font-bold text-sm mb-1"><i class="fa-solid fa-ban mr-1.5"></i>Zero AI / Zero NFT</div>
+                    <p class="text-xs text-purple-200/75">100% hand-drawn original digital artwork.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-purple-900/30 border border-purple-500/20 backdrop-blur-sm">
+                    <div class="text-pink-400 font-bold text-sm mb-1"><i class="fa-solid fa-lock mr-1.5"></i>Scam-Proof Flow</div>
+                    <p class="text-xs text-purple-200/75">No shady links or unsafe Friends &amp; Family transfers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ART GALLERY / PORTFOLIO -->
+        <section id="gallery" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-purple-500/15">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-pink-400">Portfolio Showcase</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">Featured Artworks by @beezz</h2>
+                    <p class="text-sm text-purple-200/80 mt-2">Click any piece to inspect full details. Filter by style below.</p>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2" role="tablist" aria-label="Gallery Category Filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-purple-600 to-pink-500 text-white shadow-md shadow-pink-500/20 transition">
+                        All Art
+                    </button>
+                    <button data-filter="sketches" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-purple-900/50 text-purple-200 border border-purple-500/25 hover:border-pink-400/50 transition">
+                        Sketches
+                    </button>
+                    <button data-filter="fullcolor" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-purple-900/50 text-purple-200 border border-purple-500/25 hover:border-pink-400/50 transition">
+                        Full Color
+                    </button>
+                    <button data-filter="sheets" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-purple-900/50 text-purple-200 border border-purple-500/25 hover:border-pink-400/50 transition">
+                        Character Sheets
+                    </button>
+                </div>
+            </div>
+
+            <!-- 
+            ========================================================================================
+            HOW TO UPLOAD YOUR OWN ART ON GITHUB PAGES:
+            1. Create a folder named `images` in your GitHub repository (next to this `index.html`).
+            2. Upload your artwork files (e.g., `images/art1.png`, `images/sketch1.jpg`).
+            3. Inside any `.art-card` below, replace the `<svg>...</svg>` block with:
+               <img src="images/art1.png" alt="Artwork Title by @beezz" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            4. Update the `data-title`, `data-category`, `data-desc`, and `data-img` attributes on the card!
+            ========================================================================================
+            -->
+
+            <!-- Gallery Grid -->
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1: Full Color -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="fullcolor"
+                    data-title="Starlight Witch — Full Rendered Bust"
+                    data-badge="Full Color"
+                    data-desc="Soft painterly shading with glowing magenta rim lighting and custom magical particle effects.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-gradient-to-br from-purple-900 via-fuchsia-900 to-pink-800 flex items-center justify-center">
+                        <!-- Custom Vector Placeholder Illustration (Replace with <img> on GitHub) -->
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="g1" cx="50%" cy="45%" r="55%">
+                                    <stop offset="0%" stop-color="#ff70d9"/>
+                                    <stop offset="55%" stop-color="#7b2cbf"/>
+                                    <stop offset="100%" stop-color="#190c26"/>
+                                </radialGradient>
+                            </defs>
+                            <rect width="400" height="300" fill="url(#g1)"/>
+                            <circle cx="200" cy="135" r="78" fill="#ffd6ff" opacity="0.18"/>
+                            <path d="M120 265 C135 195, 265 195, 280 265 Z" fill="#2b124c"/>
+                            <circle cx="200" cy="145" r="46" fill="#ffe5ec"/>
+                            <path d="M148 135 Q200 65 252 135 Q265 185 245 215 Q200 185 155 215 Q135 185 148 135 Z" fill="#ff4ecd"/>
+                            <polygon points="200,32 135,112 265,112" fill="#3c096c" stroke="#ff9ebb" stroke-width="3"/>
+                            <circle cx="110" cy="70" r="4" fill="#fff"/>
+                            <circle cx="305" cy="95" r="5" fill="#ffccd5"/>
+                            <circle cx="285" cy="55" r="3" fill="#fff"/>
+                            <text x="200" y="285" text-anchor="middle" fill="#f8ad9d" font-family="sans-serif" font-size="12" opacity="0.85">@beezz • Full Render Sample</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-pink-500/90 text-white backdrop-blur-md">Full Color</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">Starlight Witch — Rendered Bust</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Full Color • Atmospheric Lighting</p>
+                    </div>
+                </article>
+
+                <!-- Card 2: Sketches -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="sketches"
+                    data-title="Cyber Bunny Expression Study"
+                    data-badge="Sketches"
+                    data-desc="Loose, expressive purple-ink linework with soft pink blush accents from our Sketch Bundle tier.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-gradient-to-br from-plum-900 to-purple-950 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#1d102b"/>
+                            <g stroke="#e0aaff" stroke-width="2.5" fill="none" stroke-linecap="round">
+                                <path d="M175 110 C160 40, 185 35, 192 108"/>
+                                <path d="M225 110 C240 40, 215 35, 208 108"/>
+                                <circle cx="200" cy="155" r="48"/>
+                                <path d="M168 152 Q180 144 190 152"/>
+                                <path d="M210 152 Q220 144 232 152"/>
+                                <path d="M192 174 Q200 184 208 174"/>
+                                <path d="M145 255 Q200 205 255 255"/>
+                            </g>
+                            <ellipse cx="172" cy="166" rx="10" ry="5" fill="#ff4ecd" opacity="0.45"/>
+                            <ellipse cx="228" cy="166" rx="10" ry="5" fill="#ff4ecd" opacity="0.45"/>
+                            <text x="200" y="285" text-anchor="middle" fill="#c77dff" font-family="sans-serif" font-size="12" opacity="0.85">@beezz • Sketch Bundle Sample</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-purple-600/90 text-white backdrop-blur-md">Sketches</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">Cyber Bunny Expression Study</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Tinted Sketch • Dynamic Linework</p>
+                    </div>
+                </article>
+
+                <!-- Card 3: Character Sheets -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="sheets"
+                    data-title="Velvet Siren — OC Reference Sheet"
+                    data-badge="Character Sheets"
+                    data-desc="Complete character design sheet featuring front/back views, color palette swatches, and accessory callouts.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-gradient-to-tr from-indigo-950 via-purple-900 to-pink-900 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#220e36"/>
+                            <rect x="24" y="24" width="352" height="252" rx="16" fill="none" stroke="#ff70d9" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6"/>
+                            <!-- Front & Back silhouettes -->
+                            <circle cx="120" cy="95" r="24" fill="#ffccd5"/>
+                            <rect x="96" y="124" width="48" height="85" rx="18" fill="#9d4edd"/>
+                            <circle cx="220" cy="95" r="24" fill="#e0aaff"/>
+                            <rect x="196" y="124" width="48" height="85" rx="18" fill="#ff4ecd"/>
+                            <!-- Palette Swatches -->
+                            <rect x="285" y="70" width="60" height="22" rx="6" fill="#ff4ecd"/>
+                            <rect x="285" y="102" width="60" height="22" rx="6" fill="#9d4edd"/>
+                            <rect x="285" y="134" width="60" height="22" rx="6" fill="#ffccd5"/>
+                            <rect x="285" y="166" width="60" height="22" rx="6" fill="#240046"/>
+                            <text x="200" y="255" text-anchor="middle" fill="#ffc8dd" font-family="sans-serif" font-size="12">@beezz • Ref Sheet Layout Sample</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-fuchsia-600/90 text-white backdrop-blur-md">Character Sheet</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">Velvet Siren — OC Reference Sheet</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Turnaround + Color Palette + Props</p>
+                    </div>
+                </article>
+
+                <!-- Card 4: Full Color -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="fullcolor"
+                    data-title="Neon Rooftop — Half-Body Scene"
+                    data-badge="Full Color"
+                    data-desc="Full-color character piece with a custom synth-lavender city skyline background.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-gradient-to-b from-purple-800 to-pink-700 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#2d1148"/>
+                            <circle cx="290" cy="85" r="42" fill="#ff70d9" opacity="0.75"/>
+                            <rect x="30" y="140" width="55" height="160" fill="#180828"/>
+                            <rect x="95" y="110" width="70" height="190" fill="#210b36"/>
+                            <rect x="260" y="125" width="80" height="175" fill="#180828"/>
+                            <circle cx="195" cy="145" r="36" fill="#ffd6ff"/>
+                            <path d="M145 280 C155 195, 235 195, 245 280 Z" fill="#ff4ecd"/>
+                            <text x="200" y="285" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" opacity="0.85">@beezz • Scenic Illustration</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-pink-500/90 text-white backdrop-blur-md">Full Color</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">Neon Rooftop — Half-Body Scene</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Full Color + Custom Background</p>
+                    </div>
+                </article>
+
+                <!-- Card 5: Sketches -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="sketches"
+                    data-title="3x Chibi Doodle Pack"
+                    data-badge="Sketches"
+                    data-desc="Set of three playful chibi poses ideal for Discord icons, stream alerts, or OC warmups.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-plum-900 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#1b0e29"/>
+                            <g stroke="#ff85e4" stroke-width="2.5" fill="#2c1642">
+                                <circle cx="105" cy="140" r="34"/>
+                                <circle cx="200" cy="130" r="38"/>
+                                <circle cx="295" cy="140" r="34"/>
+                            </g>
+                            <text x="105" y="145" text-anchor="middle" fill="#ffd6ff" font-size="18">^‿^</text>
+                            <text x="200" y="136" text-anchor="middle" fill="#ffd6ff" font-size="20">✧ω✧</text>
+                            <text x="295" y="145" text-anchor="middle" fill="#ffd6ff" font-size="18">&gt;ᴗ&lt;</text>
+                            <text x="200" y="250" text-anchor="middle" fill="#e0aaff" font-family="sans-serif" font-size="12">@beezz • Chibi Trio Sketch Pack</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-purple-600/90 text-white backdrop-blur-md">Sketches</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">3x Chibi Doodle Pack</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Sketch Bundle • 3 Custom Poses</p>
+                    </div>
+                </article>
+
+                <!-- Card 6: Character Sheets -->
+                <article class="art-card group cursor-pointer rounded-3xl overflow-hidden bg-plum-900/70 border border-purple-500/25 hover:border-pink-400/60 transition-all shadow-lg hover:shadow-pink-500/15"
+                    data-category="sheets"
+                    data-title="Astral Knight — Outfit Variants"
+                    data-badge="Character Sheets"
+                    data-desc="Alternate outfit sheet showing casual streetwear alongside ceremonial armor design.">
+                    <div class="aspect-[4/3] w-full overflow-hidden relative bg-plum-900 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full group-hover:scale-105 transition-transform duration-500" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="#200d33"/>
+                            <rect x="45" y="45" width="140" height="210" rx="16" fill="#2e1449" stroke="#c77dff" stroke-width="2"/>
+                            <rect x="215" y="45" width="140" height="210" rx="16" fill="#3a144d" stroke="#ff4ecd" stroke-width="2"/>
+                            <text x="115" y="155" text-anchor="middle" fill="#e0aaff" font-size="13" font-weight="bold">OUTFIT A</text>
+                            <text x="285" y="155" text-anchor="middle" fill="#ff9ebb" font-size="13" font-weight="bold">OUTFIT B</text>
+                        </svg>
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-fuchsia-600/90 text-white backdrop-blur-md">Character Sheet</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors">Astral Knight — Outfit Variants</h3>
+                        <p class="text-xs text-purple-200/75 mt-1">Dual Costume Breakdown</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 3. COMMISSION TIERS & INTERACTIVE BUNDLES -->
+        <section id="bundles" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-purple-500/15">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-pink-400">Packages &amp; Pricing</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">Commission Bundles</h2>
+                <p class="text-sm sm:text-base text-purple-200/80 mt-3">
+                    Select a bundle below and customize your add-ons to calculate an instant estimate. All bundles include high-res PNG files and WIP updates!
+                </p>
+            </div>
+
+            <!-- Bundle Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                
+                <!-- Bundle 1: Sketch Bundle -->
+                <div class="bundle-card cursor-pointer rounded-3xl p-6 bg-plum-900/70 border-2 border-purple-500/25 hover:border-pink-400/60 transition-all flex flex-col justify-between relative"
+                    data-bundle-name="Sketch & Doodle Bundle"
+                    data-bundle-price="30">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-800/80 text-purple-200">Starter</span>
+                            <span class="text-xs text-pink-300 font-medium"><i class="fa-regular fa-clock mr-1"></i>2–4 Days</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Sketch &amp; Doodle Bundle</h3>
+                        <div class="mt-3 mb-4">
+                            <span class="text-3xl font-extrabold text-pink-400">$30</span>
+                            <span class="text-xs text-purple-300"> / bundle</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-purple-200/85 mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> 1 Half-body clean sketch</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> + 2 bonus expression headshots</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Purple/pink aesthetic tint</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> 1 free revision pass</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="select-bundle-btn w-full py-3 rounded-xl font-bold text-sm bg-purple-800/70 hover:bg-pink-500 text-white transition">
+                        Select Bundle
+                    </button>
+                </div>
+
+                <!-- Bundle 2: Lineart + Flat Color -->
+                <div class="bundle-card cursor-pointer rounded-3xl p-6 bg-plum-900/70 border-2 border-purple-500/25 hover:border-pink-400/60 transition-all flex flex-col justify-between relative"
+                    data-bundle-name="Clean Lineart + Flat Color"
+                    data-bundle-price="55">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-fuchsia-900/80 text-fuchsia-200">Clean &amp; Crisp</span>
+                            <span class="text-xs text-pink-300 font-medium"><i class="fa-regular fa-clock mr-1"></i>4–7 Days</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Lineart + Flat Color</h3>
+                        <div class="mt-3 mb-4">
+                            <span class="text-3xl font-extrabold text-pink-400">$55</span>
+                            <span class="text-xs text-purple-300"> / character</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-purple-200/85 mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Thigh-up crisp ink lineart</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Vibrant flat colors + cel accents</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Simple shape/gradient backdrop</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Transparent PNG included</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="select-bundle-btn w-full py-3 rounded-xl font-bold text-sm bg-purple-800/70 hover:bg-pink-500 text-white transition">
+                        Select Bundle
+                    </button>
+                </div>
+
+                <!-- Bundle 3: Full Rendered Illustration (Popular) -->
+                <div class="bundle-card selected cursor-pointer rounded-3xl p-6 bg-gradient-to-b from-purple-900/90 to-plum-900/90 border-2 border-pink-500 shadow-xl shadow-pink-500/20 transition-all flex flex-col justify-between relative"
+                    data-bundle-name="Full Rendered Illustration Bundle"
+                    data-bundle-price="95">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 text-white text-xs font-extrabold tracking-wide shadow-md">
+                        MOST POPULAR
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-pink-500/25 text-pink-300">Full Render</span>
+                            <span class="text-xs text-pink-300 font-medium"><i class="fa-regular fa-clock mr-1"></i>7–12 Days</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Full Rendered Bundle</h3>
+                        <div class="mt-3 mb-4">
+                            <span class="text-3xl font-extrabold text-pink-400">$95</span>
+                            <span class="text-xs text-purple-300"> / bundle</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-purple-100 mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Fully shaded &amp; lit illustration</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> + Matching social avatar crop</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Custom lighting &amp; sparkle FX</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> 3 WIP checkpoints included</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="select-bundle-btn w-full py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-purple-600 to-pink-500 text-white shadow-md transition">
+                        Selected ✓
+                    </button>
+                </div>
+
+                <!-- Bundle 4: Character Reference Sheet -->
+                <div class="bundle-card cursor-pointer rounded-3xl p-6 bg-plum-900/70 border-2 border-purple-500/25 hover:border-pink-400/60 transition-all flex flex-col justify-between relative"
+                    data-bundle-name="Character Reference Sheet Bundle"
+                    data-bundle-price="140">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-900/80 text-indigo-200">OC Design</span>
+                            <span class="text-xs text-pink-300 font-medium"><i class="fa-regular fa-clock mr-1"></i>10–16 Days</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Character Ref Sheet</h3>
+                        <div class="mt-3 mb-4">
+                            <span class="text-3xl font-extrabold text-pink-400">$140</span>
+                            <span class="text-xs text-purple-300"> / sheet</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-purple-200/85 mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Front &amp; Back full-body views</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> 2 expression close-up busts</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> Color palette + prop callouts</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-pink-400 mt-1"></i> 4K print-ready layout PNG</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="select-bundle-btn w-full py-3 rounded-xl font-bold text-sm bg-purple-800/70 hover:bg-pink-500 text-white transition">
+                        Select Bundle
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interactive Add-Ons & Live Price Calculator -->
+            <div class="rounded-3xl p-6 sm:p-8 bg-plum-900/80 border border-pink-500/30 backdrop-blur-xl shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                    <div class="lg:col-span-2">
+                        <h3 class="font-display font-bold text-xl text-white mb-1">Customize Your Bundle Add-Ons</h3>
+                        <p class="text-xs sm:text-sm text-purple-200/75 mb-5">Toggle optional extras below to update your estimated total automatically.</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <label class="flex items-center justify-between p-4 rounded-2xl bg-purple-950/70 border border-purple-500/25 hover:border-pink-400/50 cursor-pointer transition">
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" class="addon-checkbox w-5 h-5 rounded accent-pink-500" data-addon-name="Extra Character (+60%)" data-addon-type="percent" data-addon-value="0.60">
+                                    <div>
+                                        <div class="text-sm font-semibold text-white">Extra Character</div>
+                                        <div class="text-xs text-purple-300">Add a 2nd character in scene</div>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-pink-400">+60%</span>
+                            </label>
+
+                            <label class="flex items-center justify-between p-4 rounded-2xl bg-purple-950/70 border border-purple-500/25 hover:border-pink-400/50 cursor-pointer transition">
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" class="addon-checkbox w-5 h-5 rounded accent-pink-500" data-addon-name="Detailed Scenic Background (+$35)" data-addon-type="flat" data-addon-value="35">
+                                    <div>
+                                        <div class="text-sm font-semibold text-white">Detailed Background</div>
+                                        <div class="text-xs text-purple-300">Room interior, sky, or city</div>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-pink-400">+$35</span>
+                            </label>
+
+                            <label class="flex items-center justify-between p-4 rounded-2xl bg-purple-950/70 border border-purple-500/25 hover:border-pink-400/50 cursor-pointer transition">
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" class="addon-checkbox w-5 h-5 rounded accent-pink-500" data-addon-name="Priority Rush Delivery (+$25)" data-addon-type="flat" data-addon-value="25">
+                                    <div>
+                                        <div class="text-sm font-semibold text-white">Priority Rush Order</div>
+                                        <div class="text-xs text-purple-300">Move to top of queue (3–5 days)</div>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-pink-400">+$25</span>
+                            </label>
+
+                            <label class="flex items-center justify-between p-4 rounded-2xl bg-purple-950/70 border border-purple-500/25 hover:border-pink-400/50 cursor-pointer transition">
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" class="addon-checkbox w-5 h-5 rounded accent-pink-500" data-addon-name="Commercial / Merch Rights (+50%)" data-addon-type="percent" data-addon-value="0.50">
+                                    <div>
+                                        <div class="text-sm font-semibold text-white">Commercial / Stream Rights</div>
+                                        <div class="text-xs text-purple-300">Monetized Twitch, YouTube, Merch</div>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-pink-400">+50%</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Live Estimate Box -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-br from-purple-950 to-fuchsia-950/80 border border-pink-400/40 text-center lg:text-left">
+                        <div class="text-xs uppercase tracking-wider font-bold text-pink-300">Selected Package</div>
+                        <div id="calc-bundle-name" class="font-display font-bold text-lg text-white mt-1">Full Rendered Illustration Bundle</div>
+                        
+                        <div class="my-4 py-3 border-y border-purple-500/25 flex items-baseline justify-center lg:justify-between">
+                            <span class="text-sm text-purple-200 mr-2">Estimated Total:</span>
+                            <span id="calc-total-price" class="font-display font-extrabold text-4xl text-pink-400">$95</span>
+                        </div>
+
+                        <p class="text-xs text-purple-200/75 mb-4">
+                            50% upfront invoice ($<span id="calc-deposit-price">48</span>) • 50% upon watermarked final approval.
+                        </p>
+
+                        <a href="#order" class="block w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-purple-600 to-pink-500 text-white font-bold text-sm text-center shadow-lg shadow-pink-500/25 hover:opacity-95 transition">
+                            Lock In This Bundle <i class="fa-solid fa-arrow-down ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SUPER SAFE, SCAM-PROOF PAYMENT & TOS HUB -->
+        <section id="safety" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-purple-500/15">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-12">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emerald-400">
+                        <i class="fa-solid fa-shield-check"></i> 100% Buyer &amp; Artist Protection
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">Super Safe, Scam-Proof Payment Hub</h2>
+                </div>
+                <div class="px-4 py-2 rounded-2xl bg-emerald-500/10 border border-emerald-400/30 text-emerald-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-circle-info mr-1.5"></i> Never send money before @beezz confirms your slot!
+                </div>
+            </div>
+
+            <!-- 4-Step Anti-Scam Workflow -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+                <div class="p-6 rounded-3xl bg-plum-900/75 border border-purple-500/25">
+                    <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 font-display font-extrabold flex items-center justify-center mb-4">1</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Slot Review</h3>
+                    <p class="text-sm text-purple-200/80 leading-relaxed">Submit your order summary below. @beezz reviews references to ensure your vision is 100% doable.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-plum-900/75 border border-purple-500/25">
+                    <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 font-display font-extrabold flex items-center justify-center mb-4">2</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Official Invoice Only</h3>
+                    <p class="text-sm text-purple-200/80 leading-relaxed">@beezz sends an official <strong>PayPal Goods &amp; Services</strong>, <strong>Stripe</strong>, or <strong>VGen</strong> invoice—never sketchy links.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-plum-900/75 border border-purple-500/25">
+                    <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 font-display font-extrabold flex items-center justify-center mb-4">3</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Watermarked WIPs</h3>
+                    <p class="text-sm text-purple-200/80 leading-relaxed">Receive watermarked sketch &amp; flat-color progress shots to request adjustments before final rendering.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-plum-900/75 border border-purple-500/25">
+                    <div class="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 font-display font-extrabold flex items-center justify-center mb-4">4</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Full-Res Delivery</h3>
+                    <p class="text-sm text-purple-200/80 leading-relaxed">Once the final balance clears, unwatermarked 300DPI PNG files are delivered via Google Drive / Email.</p>
+                </div>
+            </div>
+
+            <!-- Verified Payment Platforms & Strict Anti-Scam Rules -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Verified Payment Gateways -->
+                <div class="p-7 rounded-3xl bg-plum-900/80 border border-purple-500/25">
+                    <h3 class="font-display font-bold text-xl text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-credit-card text-pink-400"></i> Verified Payment Gateways
+                    </h3>
+                    <p class="text-sm text-purple-200/80 mb-5">
+                        To keep both you and <strong>@beezz</strong> completely protected against fraud and unauthorized disputes, payments are strictly processed through verified platforms with buyer/seller protection:
+                    </p>
+                    <div class="space-y-3">
+                        <div class="p-4 rounded-2xl bg-purple-950/75 border border-purple-500/20 flex items-center justify-between">
+                            <div>
+                                <div class="font-bold text-white text-sm"><i class="fa-brands fa-paypal text-sky-400 mr-2"></i>PayPal Official Invoice (Goods &amp; Services)</div>
+                                <div class="text-xs text-purple-300 mt-0.5">Full itemized digital goods receipt &amp; buyer protection.</div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold">Verified</span>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-purple-950/75 border border-purple-500/20 flex items-center justify-between">
+                            <div>
+                                <div class="font-bold text-white text-sm"><i class="fa-solid fa-mug-hot text-pink-400 mr-2"></i>Ko-fi / VGen Verified Artist Page</div>
+                                <div class="text-xs text-purple-300 mt-0.5">Secure card &amp; Apple/Google Pay checkout with queue tracking.</div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold">Verified</span>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-purple-950/75 border border-purple-500/20 flex items-center justify-between">
+                            <div>
+                                <div class="font-bold text-white text-sm"><i class="fa-brands fa-stripe text-indigo-400 mr-2"></i>Stripe Payment Link</div>
+                                <div class="text-xs text-purple-300 mt-0.5">Bank-grade encrypted checkout for international cards.</div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold">Verified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anti-Scam & Terms of Service Rules -->
+                <div class="p-7 rounded-3xl bg-plum-900/80 border border-pink-500/25">
+                    <h3 class="font-display font-bold text-xl text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-scale-balanced text-pink-400"></i> Scam-Proof Terms of Service (ToS)
+                    </h3>
+                    <ul class="space-y-3.5 text-sm text-purple-200/85">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-shield-halved text-emerald-400 mt-1"></i>
+                            <span><strong>No Impersonators:</strong> @beezz will <em>never</em> DM you first asking for gift cards, crypto, or "Friends &amp; Family" transfers. Always verify handles match <code class="text-pink-300">@beezz</code>.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-ban text-rose-400 mt-1"></i>
+                            <span><strong>Strict No-Chargeback Policy:</strong> Filing a false chargeback after WIP approval violates ToS, revokes all usage licenses, and results in a permanent blacklist across artist beware networks.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-rotate-left text-pink-400 mt-1"></i>
+                            <span><strong>Fair Refund Guarantee:</strong> 100% refund if @beezz cannot start your piece within the promised timeframe. Once lineart is approved, deposits cover completed labor.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-robot text-purple-400 mt-1"></i>
+                            <span><strong>No AI Training / No NFTs:</strong> Commissioned art may never be fed into AI datasets, minted as NFTs, or resold without a commercial agreement.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SAFE COMMISSION ORDER GENERATOR (NO SENSITIVE DATA COLLECTED ON STATIC SITE) -->
+        <section id="order" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-purple-500/15">
+            <div class="rounded-3xl p-6 sm:p-10 bg-gradient-to-br from-plum-900/95 via-purple-950/90 to-plum-900/95 border border-pink-500/35 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="px-3.5 py-1 rounded-full bg-pink-500/15 border border-pink-400/30 text-pink-300 text-xs font-bold uppercase tracking-wider">
+                        Zero-Risk Request Builder
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl text-white mt-3">Request a Commission from @beezz</h2>
+                    <p class="text-sm text-purple-200/80 mt-2 max-w-xl mx-auto">
+                        For your security, this static GitHub page never asks for credit card numbers. Fill out your idea below to generate a verified order ticket to copy &amp; send via DM or Email!
+                    </p>
+                </div>
+
+                <form id="commission-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-2">Your Name / Handle *</label>
+                            <input type="text" id="client-name" required placeholder="e.g., @starlight_oc" class="w-full px-4 py-3 rounded-xl bg-plum-950/90 border border-purple-500/30 focus:border-pink-400 focus:outline-none text-white text-sm">
+                        </div>
+                        <div>
+                            <label for="client-contact" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-2">Preferred Contact (Discord / Email / X) *</label>
+                            <input type="text" id="client-contact" required placeholder="e.g., starlight#1234 or you@email.com" class="w-full px-4 py-3 rounded-xl bg-plum-950/90 border border-purple-500/30 focus:border-pink-400 focus:outline-none text-white text-sm">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="payment-method" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-2">Preferred Safe Payment Method *</label>
+                            <select id="payment-method" class="w-full px-4 py-3 rounded-xl bg-plum-950/90 border border-purple-500/30 focus:border-pink-400 focus:outline-none text-white text-sm">
+                                <option value="PayPal Official Invoice (Goods & Services)">PayPal Official Invoice (Goods &amp; Services)</option>
+                                <option value="Ko-fi / VGen Verified Checkout">Ko-fi / VGen Verified Checkout</option>
+                                <option value="Stripe Payment Link">Stripe Payment Link</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="ref-links" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-2">Reference Sheet / Moodboard URL</label>
+                            <input type="url" id="ref-links" placeholder="https://toyhou.se/... or Google Drive link" class="w-full px-4 py-3 rounded-xl bg-plum-950/90 border border-purple-500/30 focus:border-pink-400 focus:outline-none text-white text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="commission-notes" class="block text-xs font-bold uppercase tracking-wider text-purple-200 mb-2">Character Details, Pose &amp; Vibe *</label>
+                        <textarea id="commission-notes" rows="4" required placeholder="Tell @beezz about your character's expression, outfit colors, lighting mood, or specific bundle requests..." class="w-full px-4 py-3 rounded-xl bg-plum-950/90 border border-purple-500/30 focus:border-pink-400 focus:outline-none text-white text-sm"></textarea>
+                    </div>
+
+                    <!-- Mandatory Safety Agreement Checkbox -->
+                    <label class="flex items-start gap-3 p-4 rounded-2xl bg-purple-950/70 border border-pink-500/25 cursor-pointer">
+                        <input type="checkbox" id="tos-agree" required class="w-5 h-5 mt-0.5 rounded accent-pink-500">
+                        <span class="text-xs sm:text-sm text-purple-200/90">
+                            I have read <strong>@beezz's Scam-Proof ToS</strong> and agree to pay exclusively via official verified invoices (no chargebacks, no AI/NFT usage).
+                        </span>
+                    </label>
+
+                    <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-fuchsia-600 to-pink-500 text-white font-bold text-base shadow-xl shadow-pink-500/25 hover:opacity-95 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-wand-sparkles"></i> Generate Safe Order Summary
+                    </button>
+                </form>
+
+                <!-- Generated Copyable Ticket Box (Hidden until submitted) -->
+                <div id="ticket-output-container" class="hidden mt-8 pt-8 border-t border-purple-500/30">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-sm font-bold text-emerald-400"><i class="fa-solid fa-circle-check mr-1.5"></i>Your Verified Commission Ticket is Ready!</span>
+                        <button type="button" id="copy-ticket-btn" class="px-4 py-2 rounded-xl bg-pink-500 hover:bg-pink-400 text-white text-xs font-bold transition flex items-center gap-1.5">
+                            <i class="fa-regular fa-copy"></i> Copy Ticket
+                        </button>
+                    </div>
+                    <textarea id="ticket-text" readonly rows="10" class="w-full p-4 rounded-2xl bg-plum-950 border border-emerald-400/40 text-purple-100 font-mono text-xs leading-relaxed focus:outline-none"></textarea>
+                    
+                    <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                        <!-- Replace these placeholder links with @beezz's real social handles -->
+                        <a href="mailto:beezz.art@example.com?subject=Commission%20Request%20for%20@beezz" id="email-ticket-link" class="flex-1 py-3 px-4 rounded-xl bg-purple-800/80 hover:bg-purple-700 text-white text-xs sm:text-sm font-bold text-center transition">
+                            <i class="fa-solid fa-envelope mr-1.5"></i> Send via Email
+                        </a>
+                        <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 text-white text-xs sm:text-sm font-bold text-center transition">
+                            <i class="fa-brands fa-discord mr-1.5"></i> Paste in @beezz's Discord DM
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="relative z-10 border-t border-purple-500/20 bg-plum-950/90 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <div class="font-display font-extrabold text-xl text-white">@beezz</div>
+                <p class="text-xs text-purple-300/75 mt-1">All artwork © @beezz. Hosted safely on GitHub Pages.</p>
+            </div>
+
+            <!-- Social Links (Update hrefs with your actual profiles) -->
+            <div class="flex items-center gap-4">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-purple-900/60 border border-purple-500/25 flex items-center justify-center text-pink-300 hover:bg-pink-500 hover:text-white transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" class="w-10 h-10 rounded-xl bg-purple-900/60 border border-purple-500/25 flex items-center justify-center text-pink-300 hover:bg-pink-500 hover:text-white transition">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://ko-fi.com" target="_blank" rel="noopener noreferrer" aria-label="Ko-fi" class="w-10 h-10 rounded-xl bg-purple-900/60 border border-purple-500/25 flex items-center justify-center text-pink-300 hover:bg-pink-500 hover:text-white transition">
+                    <i class="fa-solid fa-mug-hot"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-xl bg-purple-900/60 border border-purple-500/25 flex items-center justify-center text-pink-300 hover:bg-pink-500 hover:text-white transition">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL FOR ART GALLERY -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-plum-950/90 backdrop-blur-xl">
+        <div class="relative max-w-3xl w-full rounded-3xl bg-plum-900 border border-pink-500/40 overflow-hidden shadow-2xl">
+            <button id="close-lightbox" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-plum-950/80 border border-pink-400/40 text-white hover:bg-pink-500 transition flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="lightbox-media" class="w-full max-h-[65vh] bg-plum-950 flex items-center justify-center overflow-hidden">
+                <!-- Cloned SVG or IMG inserted dynamically -->
+            </div>
+            <div class="p-6">
+                <span id="lightbox-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-pink-500/20 text-pink-300">Category</span>
+                <h3 id="lightbox-title" class="font-display font-bold text-2xl text-white mt-2">Artwork Title</h3>
+                <p id="lightbox-desc" class="text-sm text-purple-200/85 mt-1.5">Artwork description.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM TOAST NOTIFICATION (REPLACES ALERT) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden px-5 py-3.5 rounded-2xl bg-gradient-to-r from-purple-700 to-pink-600 text-white text-sm font-semibold shadow-2xl border border-pink-300/30 flex items-center gap-2.5">
+        <i class="fa-solid fa-sparkles"></i>
+        <span id="toast-message">Copied to clipboard!</span>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when clicking a link
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // 2. Toast Notification Helper (Never uses alert())
+            const toastBox = document.getElementById('toast-box');
+            const toastMessage = document.getElementById('toast-message');
+            let toastTimer;
+
+            function showToast(msg) {
+                toastMessage.textContent = msg;
+                toastBox.classList.remove('hidden');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toastBox.classList.add('hidden');
+                }, 3200);
+            }
+
+            // 3. Portfolio Gallery Category Filtering
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const artCards = document.querySelectorAll('.art-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    // Update active button styling
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-gradient-to-r', 'from-purple-600', 'to-pink-500', 'text-white', 'shadow-md');
+                        b.classList.add('bg-purple-900/50', 'text-purple-200', 'border', 'border-purple-500/25');
+                    });
+                    btn.classList.remove('bg-purple-900/50', 'text-purple-200', 'border', 'border-purple-500/25');
+                    btn.classList.add('bg-gradient-to-r', 'from-purple-600', 'to-pink-500', 'text-white', 'shadow-md');
+
+                    // Show/Hide cards
+                    artCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // 4. Lightbox Modal for Inspecting Artwork
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxMedia = document.getElementById('lightbox-media');
+            const lightboxBadge = document.getElementById('lightbox-badge');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxDesc = document.getElementById('lightbox-desc');
+            const closeLightbox = document.getElementById('close-lightbox');
+
+            artCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const visualElement = card.querySelector('svg, img');
+                    lightboxMedia.innerHTML = '';
+                    if (visualElement) {
+                        const clone = visualElement.cloneNode(true);
+                        clone.classList.remove('group-hover:scale-105');
+                        clone.style.maxHeight = '60vh';
+                        clone.style.width = 'auto';
+                        lightboxMedia.appendChild(clone);
+                    }
+                    lightboxBadge.textContent = card.getAttribute('data-badge') || 'Artwork';
+                    lightboxTitle.textContent = card.getAttribute('data-title') || '@beezz Artwork';
+                    lightboxDesc.textContent = card.getAttribute('data-desc') || '';
+                    lightboxModal.classList.remove('hidden');
+                    lightboxModal.classList.add('flex');
+                });
+            });
+
+            function hideLightbox() {
+                lightboxModal.classList.add('hidden');
+                lightboxModal.classList.remove('flex');
+            }
+
+            closeLightbox.addEventListener('click', hideLightbox);
+            lightboxModal.addEventListener('click', (e) => {
+                if (e.target === lightboxModal) hideLightbox();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) hideLightbox();
+            });
+
+            // 5. Commission Bundle Selector & Dynamic Price Calculator
+            let selectedBundleName = 'Full Rendered Illustration Bundle';
+            let selectedBasePrice = 95;
+
+            const bundleCards = document.querySelectorAll('.bundle-card');
+            const addonCheckboxes = document.querySelectorAll('.addon-checkbox');
+            const calcBundleNameEl = document.getElementById('calc-bundle-name');
+            const calcTotalPriceEl = document.getElementById('calc-total-price');
+            const calcDepositPriceEl = document.getElementById('calc-deposit-price');
+
+            function recalculateEstimate() {
+                let total = selectedBasePrice;
+
+                addonCheckboxes.forEach(cb => {
+                    if (cb.checked) {
+                        const type = cb.getAttribute('data-addon-type');
+                        const val = parseFloat(cb.getAttribute('data-addon-value'));
+                        if (type === 'flat') {
+                            total += val;
+                        } else if (type === 'percent') {
+                            total += Math.round(selectedBasePrice * val);
+                        }
+                    }
+                });
+
+                calcBundleNameEl.textContent = selectedBundleName;
+                calcTotalPriceEl.textContent = `$${total}`;
+                calcDepositPriceEl.textContent = Math.ceil(total / 2);
+                return total;
+            }
+
+            bundleCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Reset all cards
+                    bundleCards.forEach(c => {
+                        c.classList.remove('selected', 'border-pink-500', 'bg-gradient-to-b', 'from-purple-900/90', 'to-plum-900/90', 'shadow-xl', 'shadow-pink-500/20');
+                        c.classList.add('bg-plum-900/70', 'border-purple-500/25');
+                        const btn = c.querySelector('.select-bundle-btn');
+                        btn.textContent = 'Select Bundle';
+                        btn.classList.remove('bg-gradient-to-r', 'from-purple-600', 'to-pink-500', 'shadow-md');
+                        btn.classList.add('bg-purple-800/70');
+                    });
+
+                    // Highlight clicked card
+                    card.classList.remove('bg-plum-900/70', 'border-purple-500/25');
+                    card.classList.add('selected', 'border-pink-500', 'bg-gradient-to-b', 'from-purple-900/90', 'to-plum-900/90', 'shadow-xl', 'shadow-pink-500/20');
+                    const activeBtn = card.querySelector('.select-bundle-btn');
+                    activeBtn.textContent = 'Selected ✓';
+                    activeBtn.classList.remove('bg-purple-800/70');
+                    activeBtn.classList.add('bg-gradient-to-r', 'from-purple-600', 'to-pink-500', 'shadow-md');
+
+                    selectedBundleName = card.getAttribute('data-bundle-name');
+                    selectedBasePrice = parseFloat(card.getAttribute('data-bundle-price'));
+                    recalculateEstimate();
+                });
+            });
+
+            addonCheckboxes.forEach(cb => {
+                cb.addEventListener('change', recalculateEstimate);
+            });
+
+            // 6. Scam-Proof Commission Ticket Generator
+            const commissionForm = document.getElementById('commission-form');
+            const ticketOutputContainer = document.getElementById('ticket-output-container');
+            const ticketText = document.getElementById('ticket-text');
+            const copyTicketBtn = document.getElementById('copy-ticket-btn');
+            const emailTicketLink = document.getElementById('email-ticket-link');
+
+            commissionForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const clientName = document.getElementById('client-name').value.trim();
+                const clientContact = document.getElementById('client-contact').value.trim();
+                const paymentMethod = document.getElementById('payment-method').value;
+                const refLinks = document.getElementById('ref-links').value.trim() || 'Will send via DM';
+                const notes = document.getElementById('commission-notes').value.trim();
+
+                const selectedAddons = [];
+                addonCheckboxes.forEach(cb => {
+                    if (cb.checked) selectedAddons.push(cb.getAttribute('data-addon-name'));
+                });
+
+                const finalTotal = recalculateEstimate();
+                const deposit = Math.ceil(finalTotal / 2);
+
+                const summary = [
+                    `✨ COMMISSION ORDER TICKET FOR @beezz ✨`,
+                    `------------------------------------------`,
+                    `• Client: ${clientName}`,
+                    `• Contact: ${clientContact}`,
+                    `• Selected Bundle: ${selectedBundleName} ($${selectedBasePrice})`,
+                    `• Add-Ons: ${selectedAddons.length > 0 ? selectedAddons.join(', ') : 'None'}`,
+                    `• Estimated Total: $${finalTotal} USD (50% Upfront Invoice: $${deposit})`,
+                    `• Safe Payment Method: ${paymentMethod}`,
+                    `• Reference Link: ${refLinks}`,
+                    `• Project Notes: ${notes}`,
+                    `• Safety Check: Agreed to @beezz Official Invoice & Anti-Scam ToS ✓`
+                ].join('\n');
+
+                ticketText.value = summary;
+                ticketOutputContainer.classList.remove('hidden');
+
+                // Update mailto body dynamically
+                const encodedBody = encodeURIComponent(summary);
+                emailTicketLink.href = `mailto:beezz.art@example.com?subject=${encodeURIComponent('Commission Request for @beezz - ' + clientName)}&body=${encodedBody}`;
+
+                ticketOutputContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                showToast('Safe order ticket generated! Copy & send to @beezz.');
+            });
+
+            // Copy Ticket using execCommand fallback for iFrame/GitHub Pages compatibility
+            copyTicketBtn.addEventListener('click', () => {
+                ticketText.select();
+                ticketText.setSelectionRange(0, 99999);
+                try {
+                    document.execCommand('copy');
+                    showToast('Order ticket copied! Paste it in @beezz’s DM or Email.');
+                } catch (err) {
+                    showToast('Select the text box and press Ctrl+C / Cmd+C to copy.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
