@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@beezz — Art &amp; Illustrations</title>
+  <title>@beezz — Art Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <div>
@@ -14,13 +17,23 @@
         <h1>@beezz</h1>
       </div>
       <nav aria-label="Primary">
-        <a href="#gallery">Gallery</a>
-        <a href="#about">About</a>
+        <a href="index.html" class="active" aria-current="page">Gallery</a>
+        <a href="commissions.html">Commissions &amp; Payment</a>
+        <a href="about.html">About</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
+    <section class="hero-strip glass-panel">
+      <div>
+        <span class="badge">Watermarked Showcase</span>
+        <h2>Original Character Art, Sketches &amp; Fan Art</h2>
+        <p>Click any artwork to preview it in full view. Commissions are capped at <strong>€50</strong> and processed via <strong>PayPal Goods &amp; Services</strong>.</p>
+      </div>
+      <a class="cta-btn" href="commissions.html">View Commissions</a>
+    </section>
+
     <section id="gallery" aria-labelledby="gallery-heading">
       <div class="section-head">
         <h2 id="gallery-heading">Selected Pieces</h2>
@@ -30,14 +43,6 @@
       <div class="gallery-grid" id="gallery-grid">
         <!-- Populated by script.js -->
       </div>
-    </section>
-
-    <section id="about" class="about-box" aria-labelledby="about-heading">
-      <h2 id="about-heading">About @beezz</h2>
-      <p>
-        Original sketches, character studies, and fan art by <strong>@beezz</strong>.
-        Click any piece to inspect it in full view.
-      </p>
     </section>
   </main>
 
@@ -50,8 +55,9 @@
   </dialog>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-inner">
       <p>&copy; <span id="year"></span> @beezz. All rights reserved.</p>
+      <p>Max €50 • PayPal Goods &amp; Services only</p>
     </div>
   </footer>
 
